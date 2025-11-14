@@ -1,16 +1,3 @@
-"""
-app.py - Streamlit prototype: LeetCode + GitHub RAG using GROQ LLM
-Features:
-- Input GitHub username and LeetCode username (public)
-- Fetch public GitHub repos and README (best-effort)
-- Fetch LeetCode public profile & recent submissions (best-effort GraphQL)
-- Build local embeddings (sentence-transformers) and store in FAISS (in-memory)
-- Retrieval of top-K chunks + call GROQ LLM for explanation / recommendations
-Notes:
-- Set GROQ_API_KEY env var or paste into the UI.
-- Optionally set GITHUB_TOKEN env var (or paste into UI) to raise GitHub rate limits.
-"""
-
 import os
 import json
 import time
